@@ -95,6 +95,7 @@ FOOT = f"""</main>
     <div class="fine">&copy; <span id="year"></span> The {LAB}, Texas Tech University. <span class="updated">Last updated: {UPDATED}</span></div>
   </div>
 </footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "ce84bc5b110c4452a2bdb70d21088efa"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
