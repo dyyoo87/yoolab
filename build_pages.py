@@ -9,7 +9,7 @@ PHONE = "806.834.4184"
 SCHOLAR = "https://scholar.google.com/citations?user=VEdPuPUAAAAJ"
 LINKEDIN = "https://www.linkedin.com/in/danielyyoo/"
 DEPT = "https://www.depts.ttu.edu/che/"
-UPDATED = "December 19, 2026"  # change this date whenever you update the site
+UPDATED = "December 22, 2026"  # change this date whenever you update the site
 SEARCH = ("The Yoo Lab website, a university research group in chemical engineering at Texas Tech University. "
           "Visitors read about engineering programmable microbes for food, health and sustainability, meet lab members, "
           "browse publications and find PhD and undergraduate openings. Navy and scarlet academic lab homepage with research figures.")
@@ -156,6 +156,14 @@ FOUNDATIONS = [
          stats=[("3", "first-author papers (PNAS, JACS, ACS Chem Bio)")]),
 ]
 
+# ---- Commentaries & perspectives (Spotlights, News & Views, Perspectives...): newest first,
+# numbered separately with keys "C1", "C2", ... Shown in their own section on the Publications page.
+COMMENTARIES = [
+    ("C1", 'Designing electrocatalysis for microbial food production',
+     f'{ME.format("Yoo, D.Y.")}',
+     '<em>Trends in Biotechnology</em>, 2027', 'In press'),
+]
+
 PUBS = [
     (19, 'Engineering the human skin bacterium <em>Staphylococcus epidermidis</em> to make or degrade chemicals',
      f'{ME.format("Yoo, D.Y.")}, Hassan, M.I., Nguyen, T.D., Schneider, J.J., Maloney, A.L., Vedula, E.M., Merriman, J.A., Yang, D.F., Akbari, O.S., Fischbach, M.A., Voigt, C.A.',
@@ -250,7 +258,7 @@ def person(name, role, photo, note=""):
       </div>
 """
 
-DOIS = {17: "10.1073/pnas.2101027118", 16: "10.1021/jacs.0c02109", 15: "10.1021/acschembio.0c00204",
+DOIS = {"C1": "10.1016/j.tibtech.2026.12.005", 17: "10.1073/pnas.2101027118", 16: "10.1021/jacs.0c02109", 15: "10.1021/acschembio.0c00204",
     14: "10.4317/medoral.20946", 13: "10.1016/j.bjoms.2015.03.010", 12: "10.1097/ID.0000000000000248",
     11: "10.1177/0885328214553958", 10: "10.1016/j.msec.2014.07.048", 9: "10.1016/j.bone.2014.05.004",
     8: "10.1016/j.msec.2014.02.032", 7: "10.1371/journal.pone.0084845", 6: "10.1016/j.ijom.2013.07.005",
@@ -261,7 +269,8 @@ def pub_li(p):
     n, t, a, v, tag = p
     tg = f'<span class="tag">{tag}</span>' if tag else ""
     art = f'<a class="art-btn" href="https://doi.org/{DOIS[n]}" target="_blank" rel="noopener">[<span>Article</span>]</a>' if n in DOIS else ""
-    return f"""    <li><span class="n">[{n}]</span><div>
+    num = str(n).lstrip("C")
+    return f"""    <li><span class="n">[{num}]</span><div>
       <div class="title">{t}{tg}</div>
       <div class="authors">{a}</div>
       <div class="venue"><span>{v}</span>{art}</div>
@@ -280,6 +289,7 @@ tiles = "".join(f"""      <a class="tile" href="{PAGE_OF[d['id']]}">
 # ---- Recent publications on the home page: the 3 newest entries in PUBS (PUBS is newest-first).
 # To feature a new paper, add it at the top of PUBS; optionally add a one-paragraph summary here.
 SUMMARIES = {
+    "C1": "A Spotlight on work by Wei and colleagues, who pair tandem electrocatalysis with fermentation of the edible fungus <em>Neurospora intermedia</em> to turn CO<sub>2</sub> into protein-rich biomass. The study shows how a microbe's physiology can guide catalyst design, since electrochemical efficiency alone does not guarantee biological productivity.",
     19: "We metabolically engineer the skin bacterium <em>S. epidermidis</em> to produce eight volatile terpenes or to degrade skin-associated fatty acids, and show the strains persist in a six-strain community on a reconstructed human epidermis.",
     18: "A hybrid chemical-biological process converts post-consumer polyethylene into dicarboxylic acids that serve as carbon feedstocks for engineered <em>Acinetobacter baylyi</em>. The bacteria transform plastic-derived carbon into protein-rich biomass and produce the micronutrients riboflavin or &beta;-carotene, demonstrating a potential route for converting plastic waste into nutritious food ingredients.",
     17: "A crosslinked helix-dimer mimic of Sos binds wild-type and oncogenic Ras, enters cells by macropinocytosis and suppresses Ras&ndash;ERK signaling in Ras-mutant cancer cells.",
@@ -300,10 +310,12 @@ def featured_item(p):
       <div><h3>{t}</h3><div class="authors">{a}</div>{summary}</div>
     </div>
 """
+# Peer-reviewed articles only; commentaries (Spotlights etc.) go in NEWS instead.
 featured = "".join(featured_item(p) for p in PUBS[:3])
 
 # ---- News: newest first. The home page shows the 5 newest; the News page shows all.
 NEWS = [
+    ("Dec 2026", "A new Spotlight article, &ldquo;Designing electrocatalysis for microbial food production,&rdquo; is now online in <em>Trends in Biotechnology</em> and appears in the February 2027 issue. <a href=\"https://doi.org/10.1016/j.tibtech.2026.12.005\" target=\"_blank\" rel=\"noopener\">Read it</a>."),
     ("Dec 2026", "Our polyethylene-to-food manuscript is accepted at <em>Nature Chemical Engineering</em>."),
     ("Fall 2026", "Professor Yoo teaches Biochemical Engineering (CHE 4363/5363) at Texas Tech."),
     ("Sep 2026", f"The {LAB} opens in the Department of Chemical Engineering at Texas Tech University. We are recruiting PhD students and undergraduate researchers. <a href=\"join.html\">Learn more</a>."),
@@ -351,7 +363,8 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
 
 # ================================================================== RESEARCH
 PAGE_OF = {"commensal": "research-commensal.html", "food": "research-biomanufacturing.html", "peptides": "research-peptide-evolution.html"}
-RELATED = {"commensal": [0], "food": [1], "peptides": [2, 3, 4]}  # indexes into PUBS
+RELATED = {"commensal": [19], "food": ["C1", 18], "peptides": [17, 16, 15]}  # paper numbers, as in PUBS
+PUB_BY_N = {p[0]: p for p in PUBS + COMMENTARIES}
 
 found = "".join(f"""    <div class="card">
       <div class="where">{f['where']}</div>
@@ -423,7 +436,7 @@ def photo_html(f):
 # one page per research direction
 for i, d in enumerate(DIRECTIONS, 1):
     bl = "".join(f"<li>{b}</li>" for b in d["bullets"])
-    rel = "".join(pub_li(PUBS[k]) for k in RELATED[d["id"]])
+    rel = "".join(pub_li(PUB_BY_N[k]) for k in RELATED[d["id"]])
     others = "".join(f'<a href="{PAGE_OF[o["id"]]}">{o["short"]}</a>' for o in DIRECTIONS if o is not d)
     page(PAGE_OF[d["id"]], f"{d['short']} | {LAB}", d["teaser"], f"""
 <div class="page-head"><div class="container">
@@ -523,7 +536,7 @@ page("people.html", f"People | {LAB}", f"Members of the {LAB}.", f"""
 page("publications.html", f"Publications | {LAB}", f"Publications of the {LAB}.", f"""
 <div class="page-head"><div class="container">
   <h1>Publications</h1>
-  <div class="pub-tools"><a href="#articles">Peer-reviewed articles</a><a href="#chapters">Book chapters</a><a href="#patents">Patents</a><a href="{SCHOLAR}">Google Scholar &rarr;</a></div>
+  <div class="pub-tools"><a href="#articles">Peer-reviewed articles</a><a href="#chapters">Book chapters</a><a href="#commentaries">Commentaries &amp; perspectives</a><a href="#patents">Patents</a><a href="{SCHOLAR}">Google Scholar &rarr;</a></div>
 </div></div>
 
 <section><div class="container">
@@ -542,6 +555,12 @@ page("publications.html", f"Publications | {LAB}", f"Publications of the {LAB}."
       <div class="venue"><span><em>Protein-Protein Interaction Regulators</em>, Royal Society of Chemistry, London, 2020, 124&ndash;146</span><a class="art-btn" href="https://books.rsc.org/books/edited-volume/765/chapter-abstract/492537/Hydrogen-Bond-Surrogate-Stabilized-Helices-as" target="_blank" rel="noopener">[<span>Article</span>]</a></div>
     </div></li>
     </ul>
+  </div>
+
+  <div class="pub-group" id="commentaries">
+    <h2>Commentaries &amp; perspectives</h2>
+    <ul class="pubs">
+{''.join(pub_li(p) for p in COMMENTARIES)}    </ul>
   </div>
 
   <div class="pub-group" id="patents">
