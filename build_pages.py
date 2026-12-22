@@ -315,7 +315,7 @@ featured = "".join(featured_item(p) for p in PUBS[:3])
 
 # ---- News: newest first. The home page shows the 5 newest; the News page shows all.
 NEWS = [
-    ("Dec 2026", "A new Spotlight article, &ldquo;Designing electrocatalysis for microbial food production,&rdquo; is now online in <em>Trends in Biotechnology</em> and appears in the February 2027 issue. <a href=\"https://doi.org/10.1016/j.tibtech.2026.12.005\" target=\"_blank\" rel=\"noopener\">Read it</a>."),
+    ("Dec 2026", "A new Spotlight article, &ldquo;Designing electrocatalysis for microbial food production,&rdquo; is now online in <em>Trends in Biotechnology</em> and appears in the February 2027 issue. <a href=\"https://doi.org/10.1016/j.tibtech.2026.12.005\" target=\"_blank\" rel=\"noopener\"><strong>Read it</strong></a>."),
     ("Dec 2026", "Our polyethylene-to-food manuscript is accepted at <em>Nature Chemical Engineering</em>."),
     ("Fall 2026", "Professor Yoo teaches Biochemical Engineering (CHE 4363/5363) at Texas Tech."),
     ("Sep 2026", f"The {LAB} opens in the Department of Chemical Engineering at Texas Tech University. We are recruiting PhD students and undergraduate researchers. <a href=\"join.html\">Learn more</a>."),
