@@ -229,7 +229,7 @@ STUDENTS = [  # (name, role, photo or None, note)
     ("Oluwagbemisola (Elizabeth) Adeniji", "PhD Student", "oluwagbemisola-adeniji.jpg", "M.S. Biotechnology<br>Texas Tech University, 2023<br>B.S. Biochemistry<br>Federal University of Agriculture, Abeokuta, 2018<br><em>Joining Spring 2027</em>"),
 ]
 UNDERGRADS = [  # (name, photo or None, major or None, expected graduation or None)
-    ("Beatriz Lagoa", None, "B.S. Chemical Engineering", "May 2030"),
+    ("Beatriz Lagoa", "beatriz-lagoa.jpg", "B.S. Chemical Engineering", "May 2030"),
     ("Dixon Sampson", "dixon-sampson.jpg", None, None),
     ("Jayden Ramirez", None, None, None),
     ("Mihal Jacob", "mihal-jacob.jpg", None, None),
