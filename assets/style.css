@@ -332,7 +332,7 @@ figure.photo img { padding: 0; border: 0; }
 .roles.four .card .catalog-link:hover { text-decoration:underline; }
 
 /* Justify body text (single-line text is unaffected: the last line stays left-aligned) */
-main p, main li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+main p, main li { text-align: justify; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual; }
 main .person p, main .stat, main .stat *, main .occ li, main .pub-tools, main .crumbs { text-align: inherit; hyphens: manual; -webkit-hyphens: manual; }
 
 /* Graduate students: 4 per row (wider text), photos kept the same size as undergraduates (5 per row) */
