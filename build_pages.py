@@ -352,7 +352,7 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
 
 <section>
   <div class="container">
-    <div class="section-title"><h2>News</h2><a href="news.html">All news &rarr;</a></div>
+    <div class="section-title"><h2>Recent news</h2><a href="news.html">All news &rarr;</a></div>
     <ul class="news">
 {news_list(NEWS[:5])}    </ul>
   </div>
