@@ -355,6 +355,10 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
     <div class="section-title"><h2>Research directions</h2><a href="research.html">All research &rarr;</a></div>
     <div class="tiles">
 {tiles}    </div>
+    <div class="callout" style="margin-top:32px">
+      <h3>Join us</h3>
+      <p style="margin:0">We are recruiting PhD students and undergraduate researchers. <a href="join.html">See open positions</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -549,12 +553,6 @@ page("people.html", f"People | {LAB}", f"Members of the {LAB}.", f"""
 {ugs}  </div>
 </div></section>
 
-<section class="soft"><div class="container">
-  <div class="callout" style="background:#fff">
-    <h3>Join us</h3>
-    <p style="margin:0">We are recruiting PhD students and undergraduate researchers. <a href="join.html">See open positions</a>.</p>
-  </div>
-</div></section>
 """)
 
 # ================================================================== PUBLICATIONS
