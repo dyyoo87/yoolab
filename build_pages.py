@@ -347,8 +347,6 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
     <h1>Engineering programmable microbes for <span>food, health, and sustainability</span></h1>
     <p>The {LAB} builds microorganisms and synthetic biological systems with new chemical and functional capabilities. We combine synthetic biology, metabolic engineering and bioprocess engineering to work at the interfaces between microbes, their hosts and their environment.</p>
     <ul class="areas"><li>Synthetic biology</li><li>Metabolic engineering</li><li>Bioprocess engineering</li><li>Food biotechnology</li><li>Host&ndash;microbe interactions</li><li>Peptide therapeutics</li></ul>
-    <a class="btn" href="research.html">Our research</a>
-    <a class="btn ghost" href="join.html">Join the lab</a>
   </div>
 </section>
 
