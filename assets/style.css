@@ -348,3 +348,7 @@ main .person p, main .stat, main .stat *, main .occ li, main .pub-tools, main .c
 
 /* News: links inside news items are always bold */
 .news a { font-weight: 700; }
+
+/* Research tiles: line up the "Learn more" links at the bottom of each tile */
+.tile .body { flex: 1; display: flex; flex-direction: column; }
+.tile .more { margin-top: auto; padding-top: 12px; }
