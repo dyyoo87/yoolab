@@ -131,7 +131,7 @@ DIRECTIONS = [
          question="Can we design microbial food systems that run on waste and renewable carbon, anywhere they are needed?",
          caption="Living biomanufactories: diversification of feedstocks, programmable nutrition, expanding edible microorganisms, and synthetic cells as microbial food.",
          caption2="Coupling electrochemical CO&#8322; conversion with fungal fermentation to make protein-rich food biomass."),
-    dict(id="peptides", short="Peptide evolution", tile="tile-peptides.jpg",
+    dict(id="peptides", featured=dict(title="Featured work: a Sos proteomimetic as a pan-Ras inhibitor", img="fig-sos-proteomimetic.png", alt="H-Ras bound by the Sos &alpha;H and &alpha;I helices, with helical wheels of the native sequence and the optimized crosslinked helix dimer CHD-5", text="Ras proteins are activated by Sos, which engages Ras through two helices, &alpha;H and &alpha;I. We mimicked this two-helix interface with a crosslinked helix dimer: native hotspot residues were kept, others modified, aliphatic residues optimized, and the two helices tied together by a covalent crosslinker. The resulting proteomimetic, CHD-5, binds wild-type and oncogenic Ras, enters cells by macropinocytosis and suppresses Ras&ndash;ERK signaling in Ras-mutant cancer cells.", cite="Yoo <em>et al.</em>, <em>Proc Natl Acad Sci USA</em>, 2021"), short="Peptide evolution", tile="tile-peptides.jpg",
          title="Peptide evolution for targeted therapeutics and programmable microbiomes",
          img="fig-peptides.png", alt="Peptide engineering: one cell one library, evolving bioactive peptides, personalized microbial consortia",
          teaser="Continuous evolution of modified peptides that steer microbial communities and target disease.",
