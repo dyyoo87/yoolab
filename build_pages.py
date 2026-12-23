@@ -230,13 +230,13 @@ STUDENTS = [  # (name, role, photo or None, note)
 ]
 UNDERGRADS = [  # (name, photo or None, major or None, expected graduation or None)
     ("Beatriz Lagoa", "beatriz-lagoa.jpg", "B.S. Chemical Engineering", "May 2030"),
-    ("Dixon Sampson", "dixon-sampson.jpg", None, None),
-    ("Jayden Ramirez", None, None, None),
-    ("Mihal Jacob", "mihal-jacob.jpg", None, None),
-    ("Neala Corbin", None, None, None),
-    ("Rianna Chang", None, None, None),
+    ("Dixon Sampson", "dixon-sampson.jpg", "B.S. Chemical Engineering", "May 2028"),
+    ("Jayden Ramirez", None, "B.S. Chemical Engineering", "May 2029"),
+    ("Mihal Jacob", "mihal-jacob.jpg", "B.S. Chemical Engineering", "May 2030"),
+    ("Neala Corbin", None, "B.S. Chemical Engineering", "May 2029"),
+    ("Rianna Chang", None, "B.S. Chemical Engineering", "May 2030"),
     ("Sabrina Gutierrez", "sabrina-gutierrez.jpg", "B.S. Chemical Engineering", "May 2030"),
-    ("Alyssa Jasso", None, None, None),
+    ("Alyssa Jasso", None, "B.S. Biological Systems Engineering", "May 2029"),
 ]
 
 EMAILS = {
