@@ -131,7 +131,7 @@ DIRECTIONS = [
          question="Can we design microbial food systems that run on waste and renewable carbon, anywhere they are needed?",
          caption="Living biomanufactories: diversification of feedstocks, programmable nutrition, expanding edible microorganisms, and synthetic cells as microbial food.",
          caption2="Coupling electrochemical CO&#8322; conversion with fungal fermentation to make protein-rich food biomass."),
-    dict(id="peptides", featured=dict(title="Featured work: a Sos proteomimetic as a pan-Ras inhibitor", img="fig-sos-proteomimetic.png", alt="H-Ras bound by the Sos &alpha;H and &alpha;I helices, with helical wheels of the native sequence and the optimized crosslinked helix dimer CHD-5", text="Ras proteins are activated by Sos, which engages Ras through two helices, &alpha;H and &alpha;I. We mimicked this two-helix interface with a crosslinked helix dimer: native hotspot residues were kept, others modified, aliphatic residues optimized, and the two helices tied together by a covalent crosslinker. The resulting proteomimetic, CHD-5, binds wild-type and oncogenic Ras, enters cells by macropinocytosis and suppresses Ras&ndash;ERK signaling in Ras-mutant cancer cells.", cite="Yoo <em>et al.</em>, <em>Proc Natl Acad Sci USA</em>, 2021"), short="Peptide evolution", tile="tile-peptides.jpg",
+    dict(id="peptides", featured_first=True, featured=dict(title="Featured work: a Sos proteomimetic as a pan-Ras inhibitor", img="fig-sos-proteomimetic.png", alt="H-Ras bound by the Sos &alpha;H and &alpha;I helices, with helical wheels of the native sequence and the optimized crosslinked helix dimer CHD-5", text="Ras proteins are activated by Sos, which engages Ras through two helices, &alpha;H and &alpha;I. We mimicked this two-helix interface with a crosslinked helix dimer: native hotspot residues were kept, others modified, aliphatic residues optimized, and the two helices tied together by a covalent crosslinker. The resulting proteomimetic, CHD-5, binds wild-type and oncogenic Ras, enters cells by macropinocytosis and suppresses Ras&ndash;ERK signaling in Ras-mutant cancer cells.", cite="Yoo <em>et al.</em>, <em>Proc Natl Acad Sci USA</em>, 2021"), short="Peptide evolution", tile="tile-peptides.jpg",
          title="Peptide evolution for targeted therapeutics and programmable microbiomes",
          img="fig-peptides.png", alt="Peptide engineering: one cell one library, evolving bioactive peptides, personalized microbial consortia",
          teaser="Continuous evolution of modified peptides that steer microbial communities and target disease.",
@@ -448,6 +448,22 @@ def photo_html(f):
     return f"""
 <div class="container"><figure class="photo"><img src="assets/img/{f['photo']}" alt="{f['photo_caption']}"><figcaption>{f['photo_caption']}</figcaption></figure></div>"""
 
+def fig_block(d):
+    """Main figure, extras and featured work; featured goes above the figure when d['featured_first']."""
+    tail = f"{main_fig(d)}\n    {extra_html(d)}"
+    if d.get("featured_first"):
+        return f"""</div>
+</div></section>
+{featured_html(d)}
+<section><div class="container"><div class="direction-body">
+    {tail}
+  </div>
+</div></section>"""
+    return f"""{tail}
+  </div>
+</div></section>
+{featured_html(d)}"""
+
 # one page per research direction
 for i, d in enumerate(DIRECTIONS, 1):
     bl = "".join(f"<li>{b}</li>" for b in d["bullets"])
@@ -466,11 +482,7 @@ for i, d in enumerate(DIRECTIONS, 1):
       <div><p class="lead" style="font-size:1.08rem">{d['intro']}</p><p><strong>Guiding question:</strong> {d['question']}</p></div>
       <div><h3 style="font-size:1.05rem;font-family:var(--font-body)">What we do</h3><ul>{bl}</ul></div>
     </div>
-    {main_fig(d)}
-    {extra_html(d)}
-  </div>
-</div></section>
-{featured_html(d)}
+    {fig_block(d)}
 
 <section class="soft"><div class="container">
   <div class="section-title"><h2>Related publications</h2><a href="publications.html">All publications &rarr;</a></div>
