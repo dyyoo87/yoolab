@@ -265,16 +265,29 @@ DOIS = {"C1": "10.1016/j.tibtech.2026.12.005", 17: "10.1073/pnas.2101027118", 16
     5: "10.1002/jbm.a.34862", 4: "10.1111/clr.12216", 3: "10.1155/2013/354125", 2: "10.1016/j.cmet.2012.04.018",
     1: "10.1021/ja904326j"}
 
-def pub_li(p):
+# ---- Images shown beside papers in "Related publications" on the research pages.
+# Key = paper number as in PUBS / COMMENTARIES; value = (file in assets/img/pubs/, short description)
+PUB_IMAGES = {
+    18: ("nce-2026-polyethylene.jpg", "Polyethylene waste is chemically depolymerized with nitric acid into mixed dicarboxylic acids, which Acinetobacter baylyi ferments into food biomass"),
+    "C1": ("tibtech-2026-spotlight.jpg", "Microbial physiology guides catalyst design: electrochemical CO2 conversion, a biocompatible chemical-biological interface, and fungal conversion to protein-rich food biomass"),
+}
+
+def pub_li(p, with_img=False):
     n, t, a, v, tag = p
+    img = PUB_IMAGES.get(n) if with_img else None
     tg = f'<span class="tag">{tag}</span>' if tag else ""
     art = f'<a class="art-btn" href="https://doi.org/{DOIS[n]}" target="_blank" rel="noopener">[<span>Article</span>]</a>' if n in DOIS else ""
     num = str(n).lstrip("C")
-    return f"""    <li><span class="n">[{num}]</span><div>
+    pic = (f'\n      <a class="pub-img" href="assets/img/pubs/{img[0]}" target="_blank" rel="noopener" title="Open full-size image">'
+           f'<img src="assets/img/pubs/{img[0]}" alt="{img[1]}"></a>') if img else ""
+    classes = (["rel"] if with_img else []) + (["has-img"] if img else [])  # with_img = research-page list (no numbers)
+    cls = f' class="{" ".join(classes)}"' if classes else ""
+    numspan = "" if with_img else f'<span class="n">[{num}]</span>'
+    return f"""    <li{cls}>{numspan}<div>
       <div class="title">{t}{tg}</div>
       <div class="authors">{a}</div>
       <div class="venue"><span>{v}</span>{art}</div>
-    </div></li>
+    </div>{pic}</li>
 """
 
 PAGE_OF = {"commensal": "research-commensal.html", "food": "research-biomanufacturing.html", "peptides": "research-peptide-evolution.html"}
@@ -435,7 +448,7 @@ def photo_html(f):
 # one page per research direction
 for i, d in enumerate(DIRECTIONS, 1):
     bl = "".join(f"<li>{b}</li>" for b in d["bullets"])
-    rel = "".join(pub_li(PUB_BY_N[k]) for k in RELATED[d["id"]])
+    rel = "".join(pub_li(PUB_BY_N[k], with_img=True) for k in RELATED[d["id"]])
     others = "".join(f'<a href="{PAGE_OF[o["id"]]}">{o["short"]}</a>' for o in DIRECTIONS if o is not d)
     page(PAGE_OF[d["id"]], f"{d['short']} | {LAB}", d["teaser"], f"""
 <div class="page-head"><div class="container">

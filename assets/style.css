@@ -352,3 +352,22 @@ main .person p, main .stat, main .stat *, main .occ li, main .pub-tools, main .c
 /* Research tiles: line up the "Learn more" links at the bottom of each tile */
 .tile .body { flex: 1; display: flex; flex-direction: column; }
 .tile .more { margin-top: auto; padding-top: 12px; }
+
+/* Related publications with an image (research pages) */
+.pubs li.has-img { grid-template-columns: 48px minmax(0, 1fr) minmax(0, 380px); gap: 12px; align-items: start; }
+.pubs li.has-img .pub-img { margin-left: 16px; }
+.pub-img { display: block; border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 6px; }
+.pub-img img { width: 100%; height: auto; display: block; }
+.pub-img:hover { border-color: var(--red); }
+@media (max-width: 760px) {
+  .pubs li.has-img { grid-template-columns: 48px minmax(0, 1fr); }
+  .pubs li.has-img .pub-img { grid-column: 2; margin-left: 0; }
+}
+/* Related publications on research pages: no numbers */
+.pubs li.rel { grid-template-columns: minmax(0, 1fr); }
+.pubs li.rel.has-img { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); }
+.pubs li.rel.has-img .pub-img { margin-left: 16px; }
+@media (max-width: 760px) {
+  .pubs li.rel.has-img { grid-template-columns: minmax(0, 1fr); }
+  .pubs li.rel.has-img .pub-img { grid-column: 1; margin-left: 0; }
+}
