@@ -344,3 +344,4 @@ main .person p, main .stat, main .stat *, main .occ li, main .pub-tools, main .c
 
 /* Rod-cells logo mark in the header */
 .brand .logo-mark { width: 48px; height: 45px; flex: 0 0 48px; display: block; }
+#undergraduate .person h3 { align-items: flex-end; }

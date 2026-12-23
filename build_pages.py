@@ -520,7 +520,7 @@ page("people.html", f"People | {LAB}", f"Members of the {LAB}.", f"""
 
 <section id="undergraduate"><div class="container">
   <h2>Undergraduate researchers</h2>
-  <div class="people" style="margin-top:24px">
+  <div class="people grads" style="margin-top:24px">
 {ugs}  </div>
 </div></section>
 
