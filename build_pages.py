@@ -357,7 +357,7 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
 {tiles}    </div>
     <div class="callout" style="margin-top:32px">
       <h3>Join us</h3>
-      <p style="margin:0">We are recruiting PhD students and undergraduate researchers. <a href="join.html">See open positions</a>.</p>
+      <p style="margin:0">We are recruiting PhD students and undergraduate researchers. <a href="join.html" style="font-weight:700">See open positions</a>.</p>
     </div>
   </div>
 </section>
@@ -613,7 +613,7 @@ page("join.html", f"Join Us | {LAB}", f"Open positions in the {LAB}.", f"""
         <li>Openings starting Fall 2027</li>
         <li>Backgrounds in chemical engineering, bioengineering, biotechnology, biology, chemistry or related fields</li>
         <li>Prior research experience is valued, but enthusiasm, independence and willingness to learn are essential</li>
-        <li>Apply to the <a href="{DEPT}">TTU Chemical Engineering graduate program</a> and mention the {LAB}</li>
+        <li>Apply to the <a href="{DEPT}" style="font-weight:700">TTU Chemical Engineering graduate program</a> and mention the {LAB}</li>
       </ul>
     </div>
     <div class="card">
@@ -641,8 +641,8 @@ page("join.html", f"Join Us | {LAB}", f"Open positions in the {LAB}.", f"""
 <section class="soft" style="padding-top:0;border-top:0"><div class="container" style="padding-top:56px">
   <div class="callout" style="background:#fff">
     <h3>Interested in joining?</h3>
-    <p>Email Dr. Daniel Yoo at <a href="mailto:{EMAIL}">{EMAIL}</a> with your CV and a cover letter that briefly describes your research interests.</p>
-    <p style="margin:0;color:var(--muted)">Read about our <a href="research.html">research directions</a> and <a href="publications.html">publications</a> first, and tell us which questions excite you.</p>
+    <p>Email Dr. Daniel Yoo at <a href="mailto:{EMAIL}" style="font-weight:700">{EMAIL}</a> with your CV and a cover letter that briefly describes your research interests.</p>
+    <p style="margin:0;color:var(--muted)">Read about our <a href="research.html" style="font-weight:700">research directions</a> and <a href="publications.html" style="font-weight:700">publications</a> first, and tell us which questions excite you.</p>
   </div>
 </div></section>
 """)
