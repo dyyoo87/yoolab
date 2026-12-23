@@ -269,6 +269,9 @@ DOIS = {"C1": "10.1016/j.tibtech.2026.12.005", 17: "10.1073/pnas.2101027118", 16
 # Key = paper number as in PUBS / COMMENTARIES; value = (file in assets/img/pubs/, short description)
 PUB_IMAGES = {
     18: ("nce-2026-polyethylene.jpg", "Polyethylene waste is chemically depolymerized with nitric acid into mixed dicarboxylic acids, which Acinetobacter baylyi ferments into food biomass"),
+    17: ("pnas-2021-sos.jpg", "A crosslinked helix dimer mimicking the Sos domain blocks Ras activation, while a single helix mimic does not"),
+    16: ("jacs-2020-macropinocytosis.jpg", "Ras-driven membrane ruffling and actin remodeling form macropinosomes that carry peptidomimetics into cancer cells"),
+    15: ("acscb-2020-g12c.jpg", "A covalent peptidomimetic binds Ras G12C reversibly, then its electrophile forms an irreversible linkage to the G12C cysteine"),
     "C1": ("tibtech-2026-spotlight.jpg", "Microbial physiology guides catalyst design: electrochemical CO2 conversion, a biocompatible chemical-biological interface, and fungal conversion to protein-rich food biomass"),
 }
 
