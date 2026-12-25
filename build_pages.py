@@ -9,7 +9,7 @@ PHONE = "806.834.4184"
 SCHOLAR = "https://scholar.google.com/citations?user=VEdPuPUAAAAJ"
 LINKEDIN = "https://www.linkedin.com/in/danielyyoo/"
 DEPT = "https://www.depts.ttu.edu/che/"
-UPDATED = "December 22, 2026"  # change this date whenever you update the site
+UPDATED = "December 24, 2026"  # change this date whenever you update the site
 SEARCH = ("The Yoo Lab website, a university research group in chemical engineering at Texas Tech University. "
           "Visitors read about engineering programmable microbes for food, health and sustainability, meet lab members, "
           "browse publications and find PhD and undergraduate openings. Navy and scarlet academic lab homepage with research figures.")
@@ -118,7 +118,7 @@ DIRECTIONS = [
                   "Benchmark persistence, genetic stability and function in reconstructed human skin models"],
          question="What interactions dominate the interface between host, microbe and environment, and can commensal microbiomes be programmed to help their hosts?",
          caption="Commensal bioengineering: personalized microbial consortia, real-time bioreporting, decoding the microbiome language, and programmable commensal platforms."),
-    dict(id="food", banner="banner-food.jpg", featured=dict(title="Featured work: plastic waste to protein and vitamins", img="fig-plastic-to-food.png", alt="Plastic waste converted by a chemical process and then a biological process into microbial-based food", text="A hybrid chemical-biological process converts post-consumer polyethylene into dicarboxylic acids that serve as carbon feedstocks for engineered <em>Acinetobacter baylyi</em>. The bacteria transform plastic-derived carbon into protein-rich biomass and produce the micronutrients riboflavin or &beta;-carotene, demonstrating a potential route for converting plastic waste into nutritious food ingredients.", cite="Yoo <em>et al.</em>, <em>Nature Chemical Engineering</em>, 2026 (accepted)", photo="photo-plastic-to-food.jpg", photo_caption="From polyethylene to food: HDPE/LDPE plastic, the mixed dicarboxylic acids (DCAs) made from it, and a prototype food bar."), short="Living biomanufactories", tile="tile-food.jpg",
+    dict(id="food", banner="banner-food.jpg", featured=dict(title="Featured work: plastic waste to protein and vitamins", img="fig-plastic-to-food.png", alt="Plastic waste converted by a chemical process and then a biological process into microbial-based food", text="A hybrid chemical-biological process converts post-consumer polyethylene into dicarboxylic acids that serve as carbon feedstocks for engineered <em>Acinetobacter baylyi</em>. The bacteria transform plastic-derived carbon into protein-rich biomass and produce the micronutrients riboflavin or &beta;-carotene, demonstrating a potential route for converting plastic waste into nutritious food ingredients.", cite="Yoo <em>et al.</em>, <em>Nature Chemical Engineering</em>, 2026", photo="photo-plastic-to-food.jpg", photo_caption="From polyethylene to food: HDPE/LDPE plastic, the mixed dicarboxylic acids (DCAs) made from it, and a prototype food bar."), short="Living biomanufactories", tile="tile-food.jpg",
          title="Living biomanufactories for resilient food systems",
          img=None,
          alt="Living biomanufactories: diversification of feedstocks, programmable nutrition, expanding edible microorganisms and synthetic cells as microbial food",
@@ -170,7 +170,7 @@ PUBS = [
      '<em>Nature Communications</em>, 2026', 'Under revision'),
     (18, 'Polyethylene waste conversion to protein and vitamins using a chemical-biological process',
      f'{ME.format("Yoo, D.Y.")}, de Winter, T.M., Hassan, M.I., Stukenbroeker, T.S., Nattermann, U., Wang, A.Z., Yadav, S., Vientos-Robles, Y., Ho, J., Higginson, C.J., Yu, O., Le Roy, J.J., Voigt, C.A.',
-     '<em>Nature Chemical Engineering</em>, 2026', 'Accepted'),
+     '<em>Nature Chemical Engineering</em>, 2026', ''),
     (17, 'A Sos proteomimetic as a pan-Ras inhibitor',
      f'{ME.format("Yoo, D.Y.")}*, Hong, S.H.*, Conway, L., Richards-Corke, K.C., Parker, C.G., Arora, P.S.',
      '<em>Proc Natl Acad Sci USA</em>, 2021, 118(18), 1&ndash;11', '*Co-first author'),
@@ -258,7 +258,7 @@ def person(name, role, photo, note=""):
       </div>
 """
 
-DOIS = {"C1": "10.1016/j.tibtech.2026.12.005", 17: "10.1073/pnas.2101027118", 16: "10.1021/jacs.0c02109", 15: "10.1021/acschembio.0c00204",
+DOIS = {"C1": "10.1016/j.tibtech.2026.12.005", 18: "10.1038/s44286-026-00475-z", 17: "10.1073/pnas.2101027118", 16: "10.1021/jacs.0c02109", 15: "10.1021/acschembio.0c00204",
     14: "10.4317/medoral.20946", 13: "10.1016/j.bjoms.2015.03.010", 12: "10.1097/ID.0000000000000248",
     11: "10.1177/0885328214553958", 10: "10.1016/j.msec.2014.07.048", 9: "10.1016/j.bone.2014.05.004",
     8: "10.1016/j.msec.2014.02.032", 7: "10.1371/journal.pone.0084845", 6: "10.1016/j.ijom.2013.07.005",
@@ -331,6 +331,7 @@ featured = "".join(featured_item(p) for p in PUBS[:3])
 
 # ---- News: newest first. The home page shows the 5 newest; the News page shows all.
 NEWS = [
+    ("Dec 2026", "Our paper, &ldquo;Polyethylene waste conversion to protein and vitamins using a chemical&ndash;biological process,&rdquo; is now published in <em>Nature Chemical Engineering</em>. <a href=\"https://doi.org/10.1038/s44286-026-00475-z\" target=\"_blank\" rel=\"noopener\">Take a look</a>."),
     ("Dec 2026", "A new Spotlight article, &ldquo;Designing electrocatalysis for microbial food production,&rdquo; is now online in <em>Trends in Biotechnology</em> and appears in the February 2027 issue. <a href=\"https://doi.org/10.1016/j.tibtech.2026.12.005\" target=\"_blank\" rel=\"noopener\">Take a look</a>."),
     ("Dec 2026", "Our polyethylene-to-food manuscript is accepted at <em>Nature Chemical Engineering</em>."),
     ("Fall 2026", "Professor Yoo teaches Biochemical Engineering (CHE 4363/5363) at Texas Tech."),
