@@ -366,16 +366,16 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
 
 <section class="soft">
   <div class="container">
-    <div class="section-title"><h2>Recent publications</h2><a href="publications.html">All publications &rarr;</a></div>
-{featured}  </div>
-</section>
-
-<section>
-  <div class="container">
     <div class="section-title"><h2>Recent news</h2><a href="news.html">All news &rarr;</a></div>
     <ul class="news">
 {news_list(NEWS[:10])}    </ul>
   </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Recent publications</h2><a href="publications.html">All publications &rarr;</a></div>
+{featured}  </div>
 </section>
 
 """)
