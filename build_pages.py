@@ -331,9 +331,12 @@ featured = "".join(featured_item(p) for p in PUBS[:3])
 
 # ---- News: newest first. The home page shows the 5 newest; the News page shows all.
 NEWS = [
+    ("Jan 13, 2027", "Professor Yoo teaches Mass Transfer (CHE 3341) at Texas Tech."),
+    ("Jan 6, 2027", "Oluwagbemisola Adeniji joins the lab as our second PhD student. Welcome, Oluwagbemisola! <a href=\"people.html#graduate\">Meet the team</a>."),
     ("Dec 24, 2026", "Our plastic-to-food work is featured in <a href=\"https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224\" target=\"_blank\" rel=\"noopener\">MIT News</a>, with further coverage from <a href=\"https://phys.org/news/2026-12-plastic-food-ingredients.html\" target=\"_blank\" rel=\"noopener\">Phys.org</a>, <a href=\"https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients\" target=\"_blank\" rel=\"noopener\">Interesting Engineering</a>, <a href=\"https://www.nanowerk.com/news2/biotech/newsid=70864.php\" target=\"_blank\" rel=\"noopener\">Nanowerk</a>, <a href=\"https://www.scinexx.de/news/biowissen/bakterien-wandeln-plastikmuell-in-lebensmittelzutaten-um/\" target=\"_blank\" rel=\"noopener\">scinexx</a> (German) and <a href=\"https://www.ithome.com/1/047/234.htm\" target=\"_blank\" rel=\"noopener\">IT之家</a> (Chinese)."),
     ("Dec 24, 2026", "Our paper, &ldquo;Polyethylene waste conversion to protein and vitamins using a chemical&ndash;biological process,&rdquo; is now published in <em>Nature Chemical Engineering</em>. <a href=\"https://doi.org/10.1038/s44286-026-00475-z\" target=\"_blank\" rel=\"noopener\">Take a look</a>."),
     ("Dec 21, 2026", "A new Spotlight article, &ldquo;Designing electrocatalysis for microbial food production,&rdquo; is now online in <em>Trends in Biotechnology</em> and appears in the February 2027 issue. <a href=\"https://doi.org/10.1016/j.tibtech.2026.12.005\" target=\"_blank\" rel=\"noopener\">Take a look</a>."),
+    ("Oct 16, 2026", "Jacinta Amoakoa-Djan joins the lab as our first PhD student. Welcome, Jacinta! <a href=\"people.html#graduate\">Meet the team</a>."),
     ("Aug 25, 2026", "Professor Yoo teaches Biochemical Engineering (CHE 4363/5363) at Texas Tech."),
     ("Aug 17, 2026", f"The {LAB} opens in the Department of Chemical Engineering at Texas Tech University. We are recruiting PhD students and undergraduate researchers. <a href=\"join.html\">Learn more</a>."),
 ]
