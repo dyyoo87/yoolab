@@ -331,6 +331,7 @@ featured = "".join(featured_item(p) for p in PUBS[:3])
 
 # ---- News: newest first. The home page shows the 5 newest; the News page shows all.
 NEWS = [
+    ("Dec 2026", "Our plastic-to-food work is featured in <a href=\"https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224\" target=\"_blank\" rel=\"noopener\">MIT News</a>, with further coverage from <a href=\"https://phys.org/news/2026-12-plastic-food-ingredients.html\" target=\"_blank\" rel=\"noopener\">Phys.org</a>, <a href=\"https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients\" target=\"_blank\" rel=\"noopener\">Interesting Engineering</a>, <a href=\"https://www.nanowerk.com/news2/biotech/newsid=70864.php\" target=\"_blank\" rel=\"noopener\">Nanowerk</a>, <a href=\"https://www.scinexx.de/news/biowissen/bakterien-wandeln-plastikmuell-in-lebensmittelzutaten-um/\" target=\"_blank\" rel=\"noopener\">scinexx</a> (German) and <a href=\"https://www.ithome.com/1/047/234.htm\" target=\"_blank\" rel=\"noopener\">IT之家</a> (Chinese)."),
     ("Dec 2026", "Our paper, &ldquo;Polyethylene waste conversion to protein and vitamins using a chemical&ndash;biological process,&rdquo; is now published in <em>Nature Chemical Engineering</em>. <a href=\"https://doi.org/10.1038/s44286-026-00475-z\" target=\"_blank\" rel=\"noopener\">Take a look</a>."),
     ("Dec 2026", "A new Spotlight article, &ldquo;Designing electrocatalysis for microbial food production,&rdquo; is now online in <em>Trends in Biotechnology</em> and appears in the February 2027 issue. <a href=\"https://doi.org/10.1016/j.tibtech.2026.12.005\" target=\"_blank\" rel=\"noopener\">Take a look</a>."),
     ("Dec 2026", "Our polyethylene-to-food manuscript is accepted at <em>Nature Chemical Engineering</em>."),
@@ -373,7 +374,7 @@ page("index.html", f"{LAB} | Texas Tech Chemical Engineering",
   <div class="container">
     <div class="section-title"><h2>Recent news</h2><a href="news.html">All news &rarr;</a></div>
     <ul class="news">
-{news_list(NEWS[:5])}    </ul>
+{news_list(NEWS[:10])}    </ul>
   </div>
 </section>
 
